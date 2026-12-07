@@ -1,0 +1,8 @@
+# Lista de nomes para o modo "Por lista de nomes" (um por linha).
+# Use nomes de clientes, projetos, empresas... Linhas com # são ignoradas.
+# O app reconhece pastas e arquivos com nome igual, parecido ou que contenham
+# esses nomes. Ex.: "cliente_acme_backup.zip" e "Acme (2)" vão para "acme".
+acme
+projeto-aurora
+padaria-central
+loja-do-joao

@@ -1,0 +1,8 @@
+# Dados pessoais de quem usa o app (nunca publicar)
+instancias.txt
+config.json
+atualizacoes.log
+_log_movimentacao.txt
+
+# Pacotes gerados
+dist/
