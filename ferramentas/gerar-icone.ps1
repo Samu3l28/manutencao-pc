@@ -97,9 +97,9 @@ $g.FillEllipse((New-Object Drawing.SolidBrush (Cor '#06B6D4' 30)), 380, -120, 36
 $g.FillEllipse((New-Object Drawing.SolidBrush (Cor '#2563EB' 40)), -140, 300, 360, 360)
 $ic = Desenhar-Icone 150; $g.DrawImage($ic, [int](($W - 150) / 2), 52); $ic.Dispose()
 $fmt = New-Object Drawing.StringFormat; $fmt.Alignment = 'Center'
-$g.DrawString('Manutenção do PC', (New-Object Drawing.Font('Segoe UI Semibold', 34)), [Drawing.Brushes]::White, (New-Object Drawing.RectangleF(0, 220, $W, 60)), $fmt)
-$g.DrawString("Analise discos, ache duplicados, organize pastas,`nlimpe caches e atualize o Windows.", (New-Object Drawing.Font('Segoe UI', 15)), (New-Object Drawing.SolidBrush (Cor '#CBD5E1')), (New-Object Drawing.RectangleF(0, 288, $W, 70)), $fmt)
-$chips = 'Grátis', 'Código aberto', 'Windows 10 e 11'
+$g.DrawString('PC Maintenance', (New-Object Drawing.Font('Segoe UI Semibold', 34)), [Drawing.Brushes]::White, (New-Object Drawing.RectangleF(0, 220, $W, 60)), $fmt)
+$g.DrawString("Analyze disks, find duplicates, organize folders,`nclean caches and update Windows.", (New-Object Drawing.Font('Segoe UI', 15)), (New-Object Drawing.SolidBrush (Cor '#CBD5E1')), (New-Object Drawing.RectangleF(0, 288, $W, 70)), $fmt)
+$chips = 'Free', 'Open source', '12 languages', 'Windows 10 & 11'
 $fc = New-Object Drawing.Font('Segoe UI Semibold', 11.5)
 $larg = $chips | ForEach-Object { [int]$g.MeasureString($_, $fc).Width + 28 }
 $x = ($W - (($larg | Measure-Object -Sum).Sum + 12 * ($chips.Count - 1))) / 2

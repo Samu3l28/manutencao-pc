@@ -1,66 +1,100 @@
-<p align="center"><img src="docs/icone-512.png" width="110" alt="Ícone do Manutenção do PC"></p>
+<p align="center"><img src="docs/icone-512.png" width="110" alt="PC Maintenance icon"></p>
 
-<h1 align="center">Manutenção do PC</h1>
+<h1 align="center">PC Maintenance</h1>
 
 <p align="center">
-Analise qualquer disco, ache arquivos duplicados, organize pastas, limpe caches com segurança,<br>
-confira o antivírus e atualize o Windows: tudo numa janela só, grátis e sem instalar nada.
+Analyze any disk, find duplicate files, organize folders, safely clean caches,<br>
+check your antivirus and update Windows: all in one window, free, in 12 languages.
 </p>
 
-<p align="center"><img src="docs/1-inicio.png" width="820" alt="Tela inicial com os discos"></p>
+<p align="center">
+<b>English</b> · <a href="README.pt-BR.md">Português</a> · <a href="#other-languages">Español · Français · Deutsch · Italiano · العربية · Русский · Türkçe · हिन्दी · 中文 · 日本語</a>
+</p>
 
-## O que ele faz
+<p align="center"><img src="docs/1-inicio.png" width="820" alt="Home screen with disks"></p>
+
+## Features
 
 | | |
 |---|---|
-| **Início** | Cartões com o uso de cada disco, o status do Windows Defender e a versão do Windows. |
-| **Analisar disco** | Varre qualquer disco ou pasta e mostra as maiores pastas (com barra de uso), os maiores arquivos, os **arquivos duplicados** e os **compactados que já foram extraídos**. Dois cliques numa pasta entram nela. Dá para abrir o local ou mandar para a lixeira. |
-| **Limpar disco** | Mede e apaga caches (Chrome, Edge, Opera, Firefox, npm, pip, Gradle), temporários, despejos de travamento, dados gigantes de sites, imagens antigas do Android SDK e a lixeira de cada disco. |
-| **Organizar pastas** | Junta pastas e arquivos de qualquer disco **por tipo** (Imagens, Documentos, Vídeos, Instaladores…) ou **por uma lista de nomes** (clientes, projetos, empresas). Reconhece nomes parecidos e mostra uma prévia editável antes de mover. |
-| **Segurança** | Relatório do Defender, ameaças já detectadas, programas que iniciam com o Windows, tarefas agendadas, serviços, processos sem assinatura e o arquivo hosts. Varredura rápida e completa. |
-| **Atualizar Windows** | Procura e instala atualizações do sistema e de drivers (pede permissão de administrador). |
+| **Home** | Cards with the usage of every disk, Windows Defender status and Windows version. |
+| **Analyze disk** | Scans any disk or folder and shows the largest folders (with usage bars), the largest files, **duplicate files** and **archives that were already extracted**. Double-click a folder to open it. Open the location or send items to the Recycle Bin. |
+| **Clean disk** | Measures and deletes caches (Chrome, Edge, Opera, Firefox, npm, pip, Gradle), temporary files, crash dumps, huge site data, old Android SDK images and each disk's Recycle Bin. |
+| **Organize folders** | Gathers folders and files from any disk **by file type** (Images, Documents, Videos, Installers…) or **by a list of names** (clients, projects, companies). Recognizes similar names and shows an editable preview before moving. |
+| **Security** | Defender report, detected threats, startup programs, scheduled tasks, services, unsigned processes and the hosts file. Quick and full scans. |
+| **Update Windows** | Finds and installs system and driver updates (asks for administrator permission). |
 
 <p align="center">
-<img src="docs/2-analisar.png" width="410" alt="Analisar disco">
-<img src="docs/4-organizar.png" width="410" alt="Organizar pastas">
+<img src="docs/2-analisar.png" width="410" alt="Analyze disk">
+<img src="docs/4-organizar.png" width="410" alt="Organize folders">
 </p>
 
-## Segurança em primeiro lugar
+## 12 languages
 
-- **Nada é movido ou apagado sem você confirmar.** Sempre aparece uma prévia antes.
-- Ao organizar, **nada é sobrescrito**, e cada movimentação fica registrada em `_log_movimentacao.txt`.
-- Os itens apagados na tela de análise vão para a **lixeira**, então dá para restaurar.
-- O app se recusa a apagar a raiz do disco e as pastas do Windows.
-- **Nada é enviado para a internet.** Tudo roda no seu PC.
+The app opens in your Windows language automatically, and you can switch any time in the sidebar:
+English, Português, Español, Français, Deutsch, Italiano, العربية (right to left), Русский, Türkçe, हिन्दी, 中文 and 日本語.
 
-## Como usar
+<p align="center"><img src="docs/idiomas.png" width="820" alt="The app in English, Arabic, Japanese, Hindi, Chinese and Russian"></p>
 
-1. Baixe o `.zip` na [página do itch.io](https://r4ndom-28.itch.io/manutencao-do-pc) ou em [Releases](https://github.com/Samu3l28/manutencao-pc/releases).
-2. Extraia numa pasta, por exemplo `Documentos\ManutencaoPC`.
-3. Dê dois cliques em **`Abrir Manutencao do PC.bat`**.
-4. Na tela **Sobre**, clique em **Criar atalho na área de trabalho** para abrir com o ícone.
+## Safety first
 
-> Se o Windows mostrar um aviso de segurança ao abrir o `.bat`, clique em **Executar**. Também dá para clicar com o botão direito no `.zip`, ir em **Propriedades** e marcar **Desbloquear** antes de extrair.
+- **Nothing is moved or deleted without your confirmation.** There is always a preview first.
+- When organizing, **nothing is overwritten**, and every move is recorded in `_log_movimentacao.txt`.
+- Items deleted from the Analyze screen go to the **Recycle Bin**, so you can restore them.
+- The app refuses to delete drive roots and Windows folders.
+- **Nothing is sent to the internet.** Everything runs on your PC.
 
-**Requisitos:** Windows 10 ou 11. Usa o PowerShell 5.1, que já vem no Windows.
+## How to use
 
-## Organizar por lista de nomes
+1. Download the `.zip` from the [itch.io page](https://r4ndom-28.itch.io/pc-maintenance) or from [Releases](https://github.com/Samu3l28/manutencao-pc/releases).
+2. Extract it to a folder, for example `Documents\PCMaintenance`.
+3. Double-click **`ManutencaoPC.exe`**. No console window appears.
+4. On the **About** screen, click **Create desktop shortcut**.
 
-Clique em **Editar a lista de nomes** e coloque um nome por linha (o arquivo é `instancias.txt`). O app encontra pastas e arquivos:
+> The `.exe` is a tiny open-source launcher ([source](ferramentas/iniciador.cs)) and is not signed, so Windows SmartScreen may say *"Windows protected your PC"*. Click **More info → Run anyway**. You can also right-click the `.zip`, open **Properties** and tick **Unblock** before extracting.
 
-- com o **mesmo nome** (`acme`, `ACME`, `acme_db_2026-01-10`);
-- que **contêm** o nome (`Relatorio ACME março.pdf`);
-- que são **parte** do nome (`aurora` → `projeto-aurora`);
-- com **nome parecido** (`padaria-centrl` → `padaria-central`).
+**Requirements:** Windows 10 or 11. Uses PowerShell 5.1, which comes with Windows. Nothing to install.
 
-Quando um item combina com mais de um nome, ele aparece como **ambíguo** e desmarcado, para você decidir.
+## Organizing by a list of names
 
-## Para desenvolvedores
+Click **Edit the list of names** and write one name per line (the file is `instancias.txt`). The app finds folders and files:
 
-- Tudo está em [`ManutencaoPC.ps1`](ManutencaoPC.ps1): PowerShell e Windows Forms, com um motor de varredura em C# compilado na hora (`Add-Type`) para ler discos inteiros rápido e sem travar a janela.
-- O ícone e a capa são gerados por [`ferramentas/gerar-icone.ps1`](ferramentas/gerar-icone.ps1).
-- Para gerar as capturas: `ManutencaoPC.ps1 -Captura docs -CapturaDemo <pasta com arquivos de exemplo>`.
+- with the **same name** (`acme`, `ACME`, `acme_db_2026-01-10`);
+- that **contain** the name (`ACME report march.pdf`);
+- that are **part** of the name (`aurora` → `projeto-aurora`);
+- with a **similar name** (`padaria-centrl` → `padaria-central`).
 
-## Licença
+When an item matches more than one name, it shows up as **ambiguous** and unchecked, so you decide.
+
+## For developers
+
+- Everything is in [`ManutencaoPC.ps1`](ManutencaoPC.ps1): PowerShell and Windows Forms, with a C# scanning engine compiled on the fly (`Add-Type`) to read whole disks quickly without freezing the window.
+- Translations are in [`idiomas/`](idiomas), one JSON file per language. To add a language, copy `en.json`, translate the values and add the code to `$IdiomasDisponiveis`.
+- The icon and cover are generated by [`ferramentas/gerar-icone.ps1`](ferramentas/gerar-icone.ps1); the launcher by [`ferramentas/gerar-iniciador.ps1`](ferramentas/gerar-iniciador.ps1).
+- Screenshots: `ManutencaoPC.ps1 -Idioma en -Captura docs -CapturaDemo <folder with sample files>`.
+
+## Other languages
+
+**Español** — Analiza cualquier disco, encuentra archivos duplicados, organiza carpetas, limpia cachés con seguridad, revisa el antivirus y actualiza Windows. Gratis y de código abierto. Nada se mueve ni se borra sin tu confirmación.
+
+**Français** — Analysez n'importe quel disque, trouvez les doublons, organisez vos dossiers, nettoyez les caches en toute sécurité, vérifiez l'antivirus et mettez Windows à jour. Gratuit et open source. Rien n'est déplacé ni supprimé sans votre confirmation.
+
+**Deutsch** — Analysieren Sie beliebige Laufwerke, finden Sie Duplikate, sortieren Sie Ordner, leeren Sie Caches sicher, prüfen Sie den Virenschutz und aktualisieren Sie Windows. Kostenlos und Open Source. Nichts wird ohne Ihre Bestätigung verschoben oder gelöscht.
+
+**Italiano** — Analizza qualsiasi disco, trova i file duplicati, organizza le cartelle, pulisci le cache in sicurezza, controlla l'antivirus e aggiorna Windows. Gratuito e open source. Nulla viene spostato o eliminato senza la tua conferma.
+
+**العربية** — حلّل أي قرص، واعثر على الملفات المكررة، ونظّم المجلدات، ونظّف ذاكرات التخزين المؤقت بأمان، وافحص مكافح الفيروسات، وحدّث Windows. مجاني ومفتوح المصدر. لا يُنقل أو يُحذف أي شيء دون تأكيدك.
+
+**Русский** — Анализируйте любые диски, находите дубликаты, упорядочивайте папки, безопасно очищайте кэши, проверяйте антивирус и обновляйте Windows. Бесплатно и с открытым кодом. Ничего не перемещается и не удаляется без вашего подтверждения.
+
+**Türkçe** — Herhangi bir diski analiz edin, kopya dosyaları bulun, klasörleri düzenleyin, önbellekleri güvenle temizleyin, antivirüsü denetleyin ve Windows'u güncelleyin. Ücretsiz ve açık kaynak. Onayınız olmadan hiçbir şey taşınmaz veya silinmez.
+
+**हिन्दी** — किसी भी डिस्क का विश्लेषण करें, डुप्लिकेट फ़ाइलें खोजें, फ़ोल्डर व्यवस्थित करें, कैश सुरक्षित रूप से साफ़ करें, एंटीवायरस जाँचें और Windows अपडेट करें। मुफ़्त और ओपन सोर्स। आपकी पुष्टि के बिना कुछ भी न ले जाया जाता है न हटाया जाता है।
+
+**中文** — 分析任意磁盘、查找重复文件、整理文件夹、安全清理缓存、检查杀毒软件并更新 Windows。免费且开源。未经你确认，不会移动或删除任何内容。
+
+**日本語** — どのディスクも分析し、重複ファイルを見つけ、フォルダーを整理し、キャッシュを安全に削除し、ウイルス対策を確認して Windows を更新します。無料のオープンソース。確認なしに移動や削除は行われません。
+
+## License
 
 [MIT](LICENSE) © 2026 Samuel Ribeiro
